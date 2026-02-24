@@ -9,7 +9,7 @@ I’m a final-year Electronics and Communication Engineering student at PES Univ
 🌱 **I’m currently learning:**  Expanding my knowledge in **Cloud Computing (Google Cloud)** and **DevOps**.
 * Continuously sharpening my **Data Structures and Algorithms** skills in C++.
 
-💻 **My Tech Stack & Tools:** * **Languages:** C++, Python, C, JavaScript, HTML/CSS (Flexbox)
+💻 **My Tech Stack & Tools:**  **Languages:** C++, Python, C, JavaScript, HTML/CSS (Flexbox)
 * **Frameworks & Backend:** FastAPI, Next.js
 * **Databases & Systems:** PostgreSQL, SQLite, RISC-V architecture, Vitis HLS
 
