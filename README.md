@@ -2,11 +2,11 @@
 
 I’m a final-year Electronics and Communication Engineering student at PES University, Bangalore, passionate about bridging core engineering with modern software development and AI.  
 
-🔭 **I’m currently working on:** * Building full-stack, dynamic AI agents and data pipelines using **Python (FastAPI)**, **Next.js**, and **Google AI**.
+🔭 **I’m currently working on:**  Building full-stack, dynamic AI agents and data pipelines using **Python (FastAPI)**, **Next.js**, and **Google AI**.
 * Developing Agentic AI solutions and automated pipelines during my internship at EY.
 * A healthcare chatbot leveraging medical databases to provide interactive insights.
 
-🌱 **I’m currently learning:** * Expanding my knowledge in **Cloud Computing (Google Cloud)** and **DevOps**.
+🌱 **I’m currently learning:**  Expanding my knowledge in **Cloud Computing (Google Cloud)** and **DevOps**.
 * Continuously sharpening my **Data Structures and Algorithms** skills in C++.
 
 💻 **My Tech Stack & Tools:** * **Languages:** C++, Python, C, JavaScript, HTML/CSS (Flexbox)
